@@ -1,0 +1,20 @@
+
+seed 1, cam, trained on whitebox: tuning AUC 1.000 (lr 0.0001); false alarms clean 0.062, other 0.040
+  whitebox     flips 1.000; of successful caught 1.000 [1.000,1.000]; all flagged 1.000; AUC 1.000
+  transferpgd  flips 0.587; of successful caught 0.036 [0.024,0.050]; all flagged 0.026; AUC 0.356
+
+seed 1, cam, trained on transferpgd: tuning AUC 0.803 (lr 0.0003); false alarms clean 0.038, other 0.068
+  whitebox     flips 1.000; of successful caught 0.000 [0.000,0.000]; all flagged 0.000; AUC 0.000
+  transferpgd  flips 0.587; of successful caught 0.282 [0.248,0.317]; all flagged 0.273; AUC 0.854
+
+seed 1, cam, trained on directmidi: tuning AUC 1.000 (lr 0.0001); false alarms clean 0.055, other 0.030
+  whitebox     flips 1.000; of successful caught 1.000 [1.000,1.000]; all flagged 1.000; AUC 1.000
+  transfer     flips 0.736; of successful caught 0.045 [0.031,0.059]; all flagged 0.034; AUC 0.383
+  directmidi   flips 1.000; of successful caught 0.998 [0.995,1.000]; all flagged 0.998; AUC 0.999
+  transferpgd  flips 0.587; of successful caught 0.024 [0.013,0.036]; all flagged 0.017; AUC 0.334
+
+seed 1, cam, trained on transfer: tuning AUC 0.812 (lr 0.0001); false alarms clean 0.052, other 0.070
+  whitebox     flips 1.000; of successful caught 0.000 [0.000,0.000]; all flagged 0.000; AUC 0.000
+  transfer     flips 0.736; of successful caught 0.330 [0.296,0.364]; all flagged 0.297; AUC 0.837
+  directmidi   flips 1.000; of successful caught 0.003 [0.000,0.006]; all flagged 0.003; AUC 0.064
+  transferpgd  flips 0.587; of successful caught 0.213 [0.182,0.245]; all flagged 0.184; AUC 0.793

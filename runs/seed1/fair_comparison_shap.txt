@@ -1,0 +1,36 @@
+
+seed 1, trained on whitebox: tuning AUC 0.982 (lr 0.0003); false alarms clean 0.063, other 0.042
+  noise        flips 0.111; of successful caught 0.107 [0.058,0.165]; all flagged 0.158; AUC 0.678
+  whitebox     flips 1.000; of successful caught 0.908 [0.890,0.926]; all flagged 0.908; AUC 0.979
+  transfer     flips 0.736; of successful caught 0.145 [0.120,0.170]; all flagged 0.128; AUC 0.629
+  directmidi   flips 1.000; of successful caught 0.496 [0.467,0.528]; all flagged 0.496; AUC 0.870
+  transferpgd  flips 0.587; of successful caught 0.143 [0.116,0.169]; all flagged 0.117; AUC 0.606
+  transferb    flips 0.566; of successful caught 0.109 [0.085,0.135]; all flagged 0.109; AUC 0.598
+  transferpgdb flips 0.235; of successful caught 0.129 [0.090,0.173]; all flagged 0.137; AUC 0.616
+
+seed 1, trained on directmidi: tuning AUC 0.929 (lr 0.0003); false alarms clean 0.051, other 0.028
+  noise        flips 0.111; of successful caught 0.264 [0.190,0.347]; all flagged 0.322; AUC 0.771
+  whitebox     flips 1.000; of successful caught 0.811 [0.788,0.834]; all flagged 0.811; AUC 0.955
+  transfer     flips 0.736; of successful caught 0.259 [0.230,0.290]; all flagged 0.236; AUC 0.751
+  directmidi   flips 1.000; of successful caught 0.661 [0.634,0.689]; all flagged 0.661; AUC 0.925
+  transferpgd  flips 0.587; of successful caught 0.177 [0.147,0.207]; all flagged 0.166; AUC 0.666
+  transferb    flips 0.566; of successful caught 0.207 [0.174,0.239]; all flagged 0.196; AUC 0.695
+  transferpgdb flips 0.235; of successful caught 0.137 [0.094,0.180]; all flagged 0.169; AUC 0.666
+
+seed 1, shap, trained on transferpgd: tuning AUC 0.790 (lr 0.0001); false alarms clean 0.039, other 0.053
+  noise        flips 0.111; of successful caught 0.372 [0.289,0.463]; all flagged 0.236; AUC 0.808
+  whitebox     flips 1.000; of successful caught 0.244 [0.219,0.269]; all flagged 0.244; AUC 0.725
+  transfer     flips 0.736; of successful caught 0.211 [0.184,0.240]; all flagged 0.210; AUC 0.782
+  directmidi   flips 1.000; of successful caught 0.149 [0.130,0.172]; all flagged 0.149; AUC 0.710
+  transferpgd  flips 0.587; of successful caught 0.255 [0.223,0.290]; all flagged 0.248; AUC 0.801
+  transferb    flips 0.566; of successful caught 0.242 [0.210,0.275]; all flagged 0.223; AUC 0.803
+  transferpgdb flips 0.235; of successful caught 0.235 [0.184,0.286]; all flagged 0.192; AUC 0.762
+
+seed 1, shap, trained on transfer: tuning AUC 0.804 (lr 0.0003); false alarms clean 0.071, other 0.073
+  noise        flips 0.111; of successful caught 0.529 [0.438,0.612]; all flagged 0.447; AUC 0.825
+  whitebox     flips 1.000; of successful caught 0.280 [0.253,0.306]; all flagged 0.280; AUC 0.725
+  transfer     flips 0.736; of successful caught 0.386 [0.352,0.420]; all flagged 0.380; AUC 0.805
+  directmidi   flips 1.000; of successful caught 0.348 [0.320,0.375]; all flagged 0.348; AUC 0.787
+  transferpgd  flips 0.587; of successful caught 0.361 [0.323,0.397]; all flagged 0.345; AUC 0.770
+  transferb    flips 0.566; of successful caught 0.364 [0.325,0.403]; all flagged 0.367; AUC 0.795
+  transferpgdb flips 0.235; of successful caught 0.302 [0.247,0.357]; all flagged 0.303; AUC 0.740

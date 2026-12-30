@@ -1,0 +1,2 @@
+SHAP detector, 200 images: fooled 1.000; of those caught 0.005; plain PGD on the same images caught 0.890; fooled and unseen 0.995 vs 0.110
+Grad-CAM detector, 200 images: fooled 1.000; of those caught 0.005; plain PGD on the same images caught 1.000; fooled and unseen 0.995 vs 0.000
