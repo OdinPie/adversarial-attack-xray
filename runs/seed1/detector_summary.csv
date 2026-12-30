@@ -1,0 +1,6 @@
+detector,direct,transferred,false_alarms_clean,false_alarms_other
+"SHAP-Conv, trained on direct attacks",0.904,0.163,0.062,0.055
+"SHAP-Conv, trained on transferred attacks",0.270,0.326,0.047,0.063
+"SHAP-VAE, trained on clean X-rays",0.161,0.031,0.067,0.087
+"Grad-CAM check, trained on clean X-rays",,0.047,0.042,0.057
+"Internal features, trained on clean X-rays",,0.471,0.054,0.047
