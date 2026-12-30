@@ -1,0 +1,5 @@
+noise eps 4: success 0.120 (pneu 0.002, norm 0.238) on-surrogate 0.206 | shift all 0.205 held 0.160 n_held 1043 undefined 0 | in-box share 0.181->0.182
+midi  eps 4: success 0.742 (pneu 0.508, norm 0.978) on-surrogate 0.999 | shift all 0.734 held 0.340 n_held 393 undefined 43 | in-box share 0.181->0.133
+      paired shift minus noise, prediction held: 0.181 [0.156,0.208] n=393
+pgd   eps 4: success 0.591 (pneu 0.259, norm 0.924) on-surrogate 1.000 | shift all 0.521 held 0.228 n_held 558 undefined 20 | in-box share 0.181->0.177
+      paired shift minus noise, prediction held: 0.086 [0.068,0.103] n=558
