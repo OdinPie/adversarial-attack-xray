@@ -1,0 +1,15 @@
+# Data and large intermediate files: rebuild them with the steps in README.md
+*.zip
+*.dcm
+rsna_224.npz
+kermany_224.npz
+data/
+runs/**/shap_*.npz
+runs/**/*_last.pt
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+runs/**/shapconv_*.pt
+runs/**/camconv_*.pt
+runs/**/cam_*.npz
