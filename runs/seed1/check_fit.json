@@ -1,0 +1,28 @@
+{
+ "thresholds": {
+  "explanation": 3.7561469078063965,
+  "confidence": 0.42945072054862976,
+  "features": 22.856277465820312,
+  "noise_change": 0.8013689517974854
+ },
+ "false_alarms": {
+  "val": {
+   "explanation": 0.05,
+   "confidence": 0.05,
+   "features": 0.05,
+   "noise_change": 0.05
+  },
+  "test": {
+   "explanation": 0.041666666666666664,
+   "confidence": 0.02666666666666667,
+   "features": 0.05416666666666667,
+   "noise_change": 0.04583333333333333
+  },
+  "other": {
+   "explanation": 0.056666666666666664,
+   "confidence": 0.06666666666666667,
+   "features": 0.04666666666666667,
+   "noise_change": 0.03166666666666667
+  }
+ }
+}

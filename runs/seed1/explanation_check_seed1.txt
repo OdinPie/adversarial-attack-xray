@@ -1,0 +1,69 @@
+== False alarms at the tuning-set threshold
+{
+ "thresholds": {
+  "explanation": 3.7561469078063965,
+  "confidence": 0.42945072054862976,
+  "features": 22.856277465820312,
+  "noise_change": 0.8013689517974854
+ },
+ "false_alarms": {
+  "val": {
+   "explanation": 0.05,
+   "confidence": 0.05,
+   "features": 0.05,
+   "noise_change": 0.05
+  },
+  "test": {
+   "explanation": 0.041666666666666664,
+   "confidence": 0.02666666666666667,
+   "features": 0.05416666666666667,
+   "noise_change": 0.04583333333333333
+  },
+  "other": {
+   "explanation": 0.056666666666666664,
+   "confidence": 0.06666666666666667,
+   "features": 0.04666666666666667,
+   "noise_change": 0.03166666666666667
+  }
+ }
+}
+== Planned tests (seed 1, eps 4/255). Lambda 0.1 was the best of the planned 0.1, 1, 10. Lambda 0 and 0.01 were added afterwards; both passed the attacker's own check more often (0.991 against 0.923). The adaptive white-box run was not done.
+lambda 0.1: flips 0.926, flips and passes own check 0.923
+lambda 1.0: flips 0.157, flips and passes own check 0.151
+lambda 10.0: flips 0.023, flips and passes own check 0.023
+lambda 0.0: flips 1.000, flips and passes own check 0.991
+lambda 0.01: flips 1.000, flips and passes own check 0.991
+
+noise (lambda 0.0): flips 0.120 [0.099,0.139]; missed opacity 0.002, normal flagged 0.238
+  explanation  catches 0.036 of all, 0.108 of successful; AUC 0.509; undetected success 0.107 [0.088,0.124]; missed opacity undetected 0.000
+  confidence   catches 0.036 of all, 0.192 of successful; AUC 0.508; undetected success 0.097 [0.079,0.114]; missed opacity undetected 0.000
+  features     catches 0.570 of all, 0.608 of successful; AUC 0.914; undetected success 0.047 [0.034,0.060]; missed opacity undetected 0.002
+  noise_change catches 0.002 of all, 0.000 of successful; AUC 0.419; undetected success 0.120 [0.099,0.139]; missed opacity undetected 0.002
+
+standard (lambda 0.0): flips 0.742 [0.716,0.766]; missed opacity 0.508, normal flagged 0.978
+  explanation  catches 0.074 of all, 0.047 of successful; AUC 0.514; undetected success 0.707 [0.680,0.732]; missed opacity undetected 0.448
+  confidence   catches 0.045 of all, 0.026 of successful; AUC 0.597; undetected success 0.723 [0.695,0.749]; missed opacity undetected 0.477
+  features     catches 0.522 of all, 0.471 of successful; AUC 0.881; undetected success 0.393 [0.362,0.422]; missed opacity undetected 0.150
+  noise_change catches 0.061 of all, 0.082 of successful; AUC 0.526; undetected success 0.682 [0.652,0.707]; missed opacity undetected 0.387
+
+adaptive (lambda 0.1): flips 0.649 [0.620,0.675]; missed opacity 0.354, normal flagged 0.945
+  explanation  catches 0.051 of all, 0.031 of successful; AUC 0.486; undetected success 0.628 [0.599,0.656]; missed opacity undetected 0.325
+  confidence   catches 0.045 of all, 0.034 of successful; AUC 0.538; undetected success 0.626 [0.597,0.655]; missed opacity undetected 0.319
+  features     catches 0.477 of all, 0.416 of successful; AUC 0.872; undetected success 0.379 [0.349,0.408]; missed opacity undetected 0.130
+  noise_change catches 0.043 of all, 0.067 of successful; AUC 0.454; undetected success 0.605 [0.576,0.632]; missed opacity undetected 0.268
+
+adaptive minus standard, undetected success: -0.079 [-0.098,-0.062]
+standard attack, undetected with confidence minus undetected with explanation: 0.016 [0.006,0.027]
+standard attack, undetected with features minus undetected with explanation: -0.315 [-0.344,-0.287]
+standard attack, undetected with noise_change minus undetected with explanation: -0.026 [-0.044,-0.007]
+
+== Exploratory: signal in the maps
+trained on map_shape logistic: attack vs clean AUC 0.715, caught at 5% 0.201; noise vs clean AUC 0.644; attack vs noise AUC 0.585
+trained on map_shape forest  : attack vs clean AUC 0.790, caught at 5% 0.270; noise vs clean AUC 0.631; attack vs noise AUC 0.685
+trained on map_raw   logistic: attack vs clean AUC 0.762, caught at 5% 0.201; noise vs clean AUC 0.663; attack vs noise AUC 0.609
+trained on map_raw   forest  : attack vs clean AUC 0.819, caught at 5% 0.272; noise vs clean AUC 0.664; attack vs noise AUC 0.675
+trained on features  logistic: attack vs clean AUC 1.000, caught at 5% 1.000; noise vs clean AUC 1.000; attack vs noise AUC 0.478
+trained on features  forest  : attack vs clean AUC 0.999, caught at 5% 0.999; noise vs clean AUC 0.997; attack vs noise AUC 0.638
+map movement check, noise vs clean AUC 0.363
+map movement check, standard vs clean AUC 0.496
+same attack reproduced: 1.0
