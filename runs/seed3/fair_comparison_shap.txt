@@ -1,0 +1,8 @@
+
+seed 3, shap, trained on whitebox: tuning AUC 0.996 (lr 0.0003); false alarms clean 0.072, other 0.048
+  whitebox     flips 1.000; of successful caught 0.977 [0.968,0.986]; all flagged 0.977; AUC 0.993
+  transferpgd  flips 0.652; of successful caught 0.305 [0.271,0.340]; all flagged 0.277; AUC 0.734
+
+seed 3, shap, trained on transferpgd: tuning AUC 0.794 (lr 0.0001); false alarms clean 0.082, other 0.072
+  whitebox     flips 1.000; of successful caught 0.500 [0.471,0.530]; all flagged 0.500; AUC 0.822
+  transferpgd  flips 0.652; of successful caught 0.419 [0.385,0.455]; all flagged 0.412; AUC 0.797
